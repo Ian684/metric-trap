@@ -33,9 +33,9 @@ they are not empirical findings or causal evidence.
   configuration; an audit can reduce gaming while lowering goal relative to baseline.
 - Standalone HTML was generated and its structure/content inspected by tests and a
   direct integration check. **No browser rendering test was run.**
-- Six hosted CI combinations (Ubuntu, Windows, macOS × Python 3.10, 3.13) are
-  configured. Their remote results are recorded only after the GitHub Actions run is
-  observable; no cross-platform pass is claimed by this local snapshot.
+- Hosted Actions run [46876682851](https://github.com/Ian684/metric-trap/actions/runs/46876682851)
+  completed successfully on implementation commit `770fd8e0e37fcca3fa3cb2ce2f918049ac1163e4`.
+  All six configured jobs passed: Python 3.10 and 3.13 on Ubuntu, Windows, and macOS.
 
 ## Repository settings
 
@@ -45,6 +45,8 @@ they are not empirical findings or causal evidence.
   `delete_branch_on_merge=false`; those two requested settings remain blocked. No
   additional permissions were requested. An owner/admin can add the requested topics
   and enable automatic head-branch deletion in repository settings.
+- The project pull request is [#1](https://github.com/Ian684/metric-trap/pull/1);
+  it remains open and unmerged as requested.
 
 ## Immutable input hashes
 
