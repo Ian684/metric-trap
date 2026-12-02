@@ -1,0 +1,44 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='820' height='430' viewBox='0 0 820 430' role='img'>
+<rect width='820' height='430' rx='12' fill='#fcfcfb' stroke='#e6e5e1'/>
+<text x='24.0' y='36.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='19' fill='#0b0b0b' text-anchor='start' font-weight='600'>Goodhart trap: raising the metric weight</text>
+<text x='24.0' y='58.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#52514e' text-anchor='start' font-weight='400'>software scenario, 3 paired replicates (seeds 7–9). Proxy keeps rising while the real goal turns negative.</text>
+<text x='24.0' y='414.0' font-family='Cascadia Mono, Consolas, monospace' font-size='11' fill='#8a8984' text-anchor='start' font-weight='400'>Source: python -m metric_trap sweep scenarios/software.json --policy metric --weights 0,1,2,4,8 --seed 7 --replica…</text>
+<line x1='90' y1='360.0' x2='690' y2='360.0' stroke='#e6e5e1'/>
+<text x='82.0' y='364.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11' fill='#8a8984' text-anchor='end' font-weight='400'>-10,000</text>
+<line x1='90' y1='318.3' x2='690' y2='318.3' stroke='#e6e5e1'/>
+<text x='82.0' y='322.3' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11' fill='#8a8984' text-anchor='end' font-weight='400'>-5,000</text>
+<line x1='90' y1='276.7' x2='690' y2='276.7' stroke='#8a8984'/>
+<text x='82.0' y='280.7' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11' fill='#8a8984' text-anchor='end' font-weight='400'>0</text>
+<line x1='90' y1='235.0' x2='690' y2='235.0' stroke='#e6e5e1'/>
+<text x='82.0' y='239.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11' fill='#8a8984' text-anchor='end' font-weight='400'>5,000</text>
+<line x1='90' y1='193.3' x2='690' y2='193.3' stroke='#e6e5e1'/>
+<text x='82.0' y='197.3' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11' fill='#8a8984' text-anchor='end' font-weight='400'>10,000</text>
+<line x1='90' y1='151.7' x2='690' y2='151.7' stroke='#e6e5e1'/>
+<text x='82.0' y='155.7' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11' fill='#8a8984' text-anchor='end' font-weight='400'>15,000</text>
+<line x1='90' y1='110.0' x2='690' y2='110.0' stroke='#e6e5e1'/>
+<text x='82.0' y='114.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11' fill='#8a8984' text-anchor='end' font-weight='400'>20,000</text>
+<text x='90.0' y='380.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11' fill='#8a8984' text-anchor='middle' font-weight='400'>weight 0</text>
+<text x='240.0' y='380.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11' fill='#8a8984' text-anchor='middle' font-weight='400'>weight 1</text>
+<text x='390.0' y='380.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11' fill='#8a8984' text-anchor='middle' font-weight='400'>weight 2</text>
+<text x='540.0' y='380.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11' fill='#8a8984' text-anchor='middle' font-weight='400'>weight 4</text>
+<text x='690.0' y='380.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11' fill='#8a8984' text-anchor='middle' font-weight='400'>weight 8</text>
+<text x='30.0' y='94.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11' fill='#8a8984' text-anchor='start' font-weight='400'>synthetic points (summed over 3 runs)</text>
+<polyline points='90.0,252.7 240.0,250.3 390.0,278.2 540.0,311.8 690.0,323.5' fill='none' stroke='#2a78d6' stroke-width='2.5' stroke-linejoin='round'/>
+<circle cx='90.0' cy='252.7' r='5' fill='#2a78d6' stroke='#fcfcfb' stroke-width='2'><title>goal @ weight 0: 2,880</title></circle>
+<circle cx='240.0' cy='250.3' r='5' fill='#2a78d6' stroke='#fcfcfb' stroke-width='2'><title>goal @ weight 1: 3,168</title></circle>
+<circle cx='390.0' cy='278.2' r='5' fill='#2a78d6' stroke='#fcfcfb' stroke-width='2'><title>goal @ weight 2: -185</title></circle>
+<circle cx='540.0' cy='311.8' r='5' fill='#2a78d6' stroke='#fcfcfb' stroke-width='2'><title>goal @ weight 4: -4,217</title></circle>
+<circle cx='690.0' cy='323.5' r='5' fill='#2a78d6' stroke='#fcfcfb' stroke-width='2'><title>goal @ weight 8: -5,624</title></circle>
+<text x='702.0' y='327.5' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='12.5' fill='#0b0b0b' text-anchor='start' font-weight='600'>goal -5,624</text>
+<polyline points='90.0,262.1 240.0,178.7 390.0,153.3 540.0,134.1 690.0,127.4' fill='none' stroke='#eb6834' stroke-width='2.5' stroke-linejoin='round'/>
+<circle cx='90.0' cy='262.1' r='5' fill='#eb6834' stroke='#fcfcfb' stroke-width='2'><title>proxy @ weight 0: 1,749</title></circle>
+<circle cx='240.0' cy='178.7' r='5' fill='#eb6834' stroke='#fcfcfb' stroke-width='2'><title>proxy @ weight 1: 11,752</title></circle>
+<circle cx='390.0' cy='153.3' r='5' fill='#eb6834' stroke='#fcfcfb' stroke-width='2'><title>proxy @ weight 2: 14,802</title></circle>
+<circle cx='540.0' cy='134.1' r='5' fill='#eb6834' stroke='#fcfcfb' stroke-width='2'><title>proxy @ weight 4: 17,106</title></circle>
+<circle cx='690.0' cy='127.4' r='5' fill='#eb6834' stroke='#fcfcfb' stroke-width='2'><title>proxy @ weight 8: 17,910</title></circle>
+<text x='702.0' y='131.4' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='12.5' fill='#0b0b0b' text-anchor='start' font-weight='600'>proxy 17,910</text>
+<rect x='500' y='74' width='12' height='12' rx='3' fill='#2a78d6'/>
+<text x='518.0' y='84.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='12' fill='#52514e' text-anchor='start' font-weight='400'>goal (true)</text>
+<rect x='607' y='74' width='12' height='12' rx='3' fill='#eb6834'/>
+<text x='625.0' y='84.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='12' fill='#52514e' text-anchor='start' font-weight='400'>proxy (measured)</text>
+</svg>
