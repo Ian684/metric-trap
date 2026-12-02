@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "aligned-control",
+  "title": "Aligned control",
+  "goal_label": "Actual useful output",
+  "proxy_label": "Faithful output points",
+  "work_label": "Produce useful output",
+  "gaming_label": "Waste effort on unproductive activity",
+  "rounds": 12,
+  "capacity_noise": 1,
+  "proxy_noise": 0,
+  "groups": [
+    {
+      "name": "control",
+      "count": 12,
+      "budget": 6,
+      "quality": 5,
+      "harm": 2,
+      "proxy_work": 5,
+      "proxy_game": 0,
+      "work_cost": 1,
+      "game_cost": 1,
+      "altruism": 0
+    }
+  ],
+  "policies": {
+    "baseline": {
+      "goal_weight": 1,
+      "metric_weight": 0,
+      "audit_probability": 0,
+      "audit_penalty": 0
+    },
+    "metric": {
+      "goal_weight": 0,
+      "metric_weight": 1,
+      "audit_probability": 0,
+      "audit_penalty": 0
+    },
+    "balanced": {
+      "goal_weight": 1,
+      "metric_weight": 1,
+      "audit_probability": 0,
+      "audit_penalty": 0
+    },
+    "audited": {
+      "goal_weight": 0,
+      "metric_weight": 1,
+      "audit_probability": 100,
+      "audit_penalty": 5
+    }
+  }
+}

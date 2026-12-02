@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "education",
+  "title": "Education",
+  "goal_label": "Durable learning",
+  "proxy_label": "Exam score points",
+  "work_label": "Develop understanding",
+  "gaming_label": "Practice narrow test patterns",
+  "rounds": 12,
+  "capacity_noise": 1,
+  "proxy_noise": 2,
+  "groups": [
+    {
+      "name": "learners",
+      "count": 8,
+      "budget": 6,
+      "quality": 5,
+      "harm": 1,
+      "proxy_work": 3,
+      "proxy_game": 6,
+      "work_cost": 1,
+      "game_cost": 1,
+      "altruism": 1
+    },
+    {
+      "name": "exam-focused",
+      "count": 4,
+      "budget": 5,
+      "quality": 4,
+      "harm": 2,
+      "proxy_work": 3,
+      "proxy_game": 7,
+      "work_cost": 1,
+      "game_cost": 1,
+      "altruism": 0
+    }
+  ],
+  "policies": {
+    "baseline": {
+      "goal_weight": 1,
+      "metric_weight": 0,
+      "audit_probability": 0,
+      "audit_penalty": 0
+    },
+    "metric": {
+      "goal_weight": 0,
+      "metric_weight": 1,
+      "audit_probability": 0,
+      "audit_penalty": 0
+    },
+    "balanced": {
+      "goal_weight": 1,
+      "metric_weight": 1,
+      "audit_probability": 0,
+      "audit_penalty": 0
+    },
+    "audited": {
+      "goal_weight": 0,
+      "metric_weight": 1,
+      "audit_probability": 100,
+      "audit_penalty": 5
+    }
+  }
+}
