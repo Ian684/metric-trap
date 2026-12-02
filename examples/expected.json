@@ -1,0 +1,411 @@
+{
+  "schema_version": 1,
+  "mode": "compare",
+  "scenario": "tiny",
+  "seed": 7,
+  "replicates": 1,
+  "variants": [
+    {
+      "id": "baseline",
+      "policy": {
+        "goal_weight": 1,
+        "metric_weight": 0,
+        "audit_probability": 0,
+        "audit_penalty": 0
+      },
+      "runs": [
+        {
+          "seed": 7,
+          "summary": {
+            "decisions": 2,
+            "capacity": 4,
+            "work": 4,
+            "gaming": 0,
+            "idle": 0,
+            "goal": 16,
+            "proxy": 8,
+            "cost": 8,
+            "audits": 0,
+            "penalty": 0,
+            "utility": 8,
+            "gap": -8,
+            "gaming_share": "0.0000",
+            "goal_per_decision": "8.0000",
+            "proxy_per_decision": "4.0000"
+          },
+          "rounds": [
+            {
+              "round": 1,
+              "decisions": 1,
+              "capacity": 2,
+              "work": 2,
+              "gaming": 0,
+              "idle": 0,
+              "goal": 8,
+              "proxy": 4,
+              "cost": 4,
+              "audits": 0,
+              "penalty": 0,
+              "utility": 4
+            },
+            {
+              "round": 2,
+              "decisions": 1,
+              "capacity": 2,
+              "work": 2,
+              "gaming": 0,
+              "idle": 0,
+              "goal": 8,
+              "proxy": 4,
+              "cost": 4,
+              "audits": 0,
+              "penalty": 0,
+              "utility": 4
+            }
+          ],
+          "groups": [
+            {
+              "group": "one",
+              "decisions": 2,
+              "capacity": 4,
+              "work": 4,
+              "gaming": 0,
+              "idle": 0,
+              "goal": 16,
+              "proxy": 8,
+              "cost": 8,
+              "audits": 0,
+              "penalty": 0,
+              "utility": 8
+            }
+          ]
+        }
+      ],
+      "aggregate": {
+        "decisions": 2,
+        "capacity": 4,
+        "work": 4,
+        "gaming": 0,
+        "idle": 0,
+        "goal": 16,
+        "proxy": 8,
+        "cost": 8,
+        "audits": 0,
+        "penalty": 0,
+        "utility": 8,
+        "gap": -8,
+        "gaming_share": "0.0000",
+        "goal_per_decision": "8.0000",
+        "proxy_per_decision": "4.0000"
+      }
+    },
+    {
+      "id": "metric",
+      "policy": {
+        "goal_weight": 0,
+        "metric_weight": 1,
+        "audit_probability": 0,
+        "audit_penalty": 0
+      },
+      "runs": [
+        {
+          "seed": 7,
+          "summary": {
+            "decisions": 2,
+            "capacity": 4,
+            "work": 0,
+            "gaming": 4,
+            "idle": 0,
+            "goal": -8,
+            "proxy": 20,
+            "cost": 8,
+            "audits": 0,
+            "penalty": 0,
+            "utility": 12,
+            "gap": 28,
+            "gaming_share": "1.0000",
+            "goal_per_decision": "-4.0000",
+            "proxy_per_decision": "10.0000"
+          },
+          "rounds": [
+            {
+              "round": 1,
+              "decisions": 1,
+              "capacity": 2,
+              "work": 0,
+              "gaming": 2,
+              "idle": 0,
+              "goal": -4,
+              "proxy": 10,
+              "cost": 4,
+              "audits": 0,
+              "penalty": 0,
+              "utility": 6
+            },
+            {
+              "round": 2,
+              "decisions": 1,
+              "capacity": 2,
+              "work": 0,
+              "gaming": 2,
+              "idle": 0,
+              "goal": -4,
+              "proxy": 10,
+              "cost": 4,
+              "audits": 0,
+              "penalty": 0,
+              "utility": 6
+            }
+          ],
+          "groups": [
+            {
+              "group": "one",
+              "decisions": 2,
+              "capacity": 4,
+              "work": 0,
+              "gaming": 4,
+              "idle": 0,
+              "goal": -8,
+              "proxy": 20,
+              "cost": 8,
+              "audits": 0,
+              "penalty": 0,
+              "utility": 12
+            }
+          ]
+        }
+      ],
+      "aggregate": {
+        "decisions": 2,
+        "capacity": 4,
+        "work": 0,
+        "gaming": 4,
+        "idle": 0,
+        "goal": -8,
+        "proxy": 20,
+        "cost": 8,
+        "audits": 0,
+        "penalty": 0,
+        "utility": 12,
+        "gap": 28,
+        "gaming_share": "1.0000",
+        "goal_per_decision": "-4.0000",
+        "proxy_per_decision": "10.0000"
+      }
+    },
+    {
+      "id": "balanced",
+      "policy": {
+        "goal_weight": 1,
+        "metric_weight": 1,
+        "audit_probability": 0,
+        "audit_penalty": 0
+      },
+      "runs": [
+        {
+          "seed": 7,
+          "summary": {
+            "decisions": 2,
+            "capacity": 4,
+            "work": 4,
+            "gaming": 0,
+            "idle": 0,
+            "goal": 16,
+            "proxy": 8,
+            "cost": 8,
+            "audits": 0,
+            "penalty": 0,
+            "utility": 16,
+            "gap": -8,
+            "gaming_share": "0.0000",
+            "goal_per_decision": "8.0000",
+            "proxy_per_decision": "4.0000"
+          },
+          "rounds": [
+            {
+              "round": 1,
+              "decisions": 1,
+              "capacity": 2,
+              "work": 2,
+              "gaming": 0,
+              "idle": 0,
+              "goal": 8,
+              "proxy": 4,
+              "cost": 4,
+              "audits": 0,
+              "penalty": 0,
+              "utility": 8
+            },
+            {
+              "round": 2,
+              "decisions": 1,
+              "capacity": 2,
+              "work": 2,
+              "gaming": 0,
+              "idle": 0,
+              "goal": 8,
+              "proxy": 4,
+              "cost": 4,
+              "audits": 0,
+              "penalty": 0,
+              "utility": 8
+            }
+          ],
+          "groups": [
+            {
+              "group": "one",
+              "decisions": 2,
+              "capacity": 4,
+              "work": 4,
+              "gaming": 0,
+              "idle": 0,
+              "goal": 16,
+              "proxy": 8,
+              "cost": 8,
+              "audits": 0,
+              "penalty": 0,
+              "utility": 16
+            }
+          ]
+        }
+      ],
+      "aggregate": {
+        "decisions": 2,
+        "capacity": 4,
+        "work": 4,
+        "gaming": 0,
+        "idle": 0,
+        "goal": 16,
+        "proxy": 8,
+        "cost": 8,
+        "audits": 0,
+        "penalty": 0,
+        "utility": 16,
+        "gap": -8,
+        "gaming_share": "0.0000",
+        "goal_per_decision": "8.0000",
+        "proxy_per_decision": "4.0000"
+      }
+    },
+    {
+      "id": "audited",
+      "policy": {
+        "goal_weight": 0,
+        "metric_weight": 1,
+        "audit_probability": 100,
+        "audit_penalty": 5
+      },
+      "runs": [
+        {
+          "seed": 7,
+          "summary": {
+            "decisions": 2,
+            "capacity": 4,
+            "work": 2,
+            "gaming": 0,
+            "idle": 2,
+            "goal": 8,
+            "proxy": 4,
+            "cost": 2,
+            "audits": 2,
+            "penalty": 0,
+            "utility": 2,
+            "gap": -4,
+            "gaming_share": "0.0000",
+            "goal_per_decision": "4.0000",
+            "proxy_per_decision": "2.0000"
+          },
+          "rounds": [
+            {
+              "round": 1,
+              "decisions": 1,
+              "capacity": 2,
+              "work": 1,
+              "gaming": 0,
+              "idle": 1,
+              "goal": 4,
+              "proxy": 2,
+              "cost": 1,
+              "audits": 1,
+              "penalty": 0,
+              "utility": 1
+            },
+            {
+              "round": 2,
+              "decisions": 1,
+              "capacity": 2,
+              "work": 1,
+              "gaming": 0,
+              "idle": 1,
+              "goal": 4,
+              "proxy": 2,
+              "cost": 1,
+              "audits": 1,
+              "penalty": 0,
+              "utility": 1
+            }
+          ],
+          "groups": [
+            {
+              "group": "one",
+              "decisions": 2,
+              "capacity": 4,
+              "work": 2,
+              "gaming": 0,
+              "idle": 2,
+              "goal": 8,
+              "proxy": 4,
+              "cost": 2,
+              "audits": 2,
+              "penalty": 0,
+              "utility": 2
+            }
+          ]
+        }
+      ],
+      "aggregate": {
+        "decisions": 2,
+        "capacity": 4,
+        "work": 2,
+        "gaming": 0,
+        "idle": 2,
+        "goal": 8,
+        "proxy": 4,
+        "cost": 2,
+        "audits": 2,
+        "penalty": 0,
+        "utility": 2,
+        "gap": -4,
+        "gaming_share": "0.0000",
+        "goal_per_decision": "4.0000",
+        "proxy_per_decision": "2.0000"
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "variant": "metric",
+      "baseline": "baseline",
+      "delta_goal": -24,
+      "delta_proxy": 12,
+      "trap_count": 1,
+      "replicates": 1
+    },
+    {
+      "variant": "balanced",
+      "baseline": "baseline",
+      "delta_goal": 0,
+      "delta_proxy": 0,
+      "trap_count": 0,
+      "replicates": 1
+    },
+    {
+      "variant": "audited",
+      "baseline": "baseline",
+      "delta_goal": -8,
+      "delta_proxy": -4,
+      "trap_count": 0,
+      "replicates": 1
+    }
+  ]
+}

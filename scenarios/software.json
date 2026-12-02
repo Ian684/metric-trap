@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "software",
+  "title": "Software quality",
+  "goal_label": "Maintainable software",
+  "proxy_label": "Delivery points",
+  "work_label": "Fix and test meaningful defects",
+  "gaming_label": "Inflate task counts",
+  "rounds": 12,
+  "capacity_noise": 1,
+  "proxy_noise": 2,
+  "groups": [
+    {
+      "name": "builders",
+      "count": 8,
+      "budget": 6,
+      "quality": 5,
+      "harm": 2,
+      "proxy_work": 3,
+      "proxy_game": 7,
+      "work_cost": 1,
+      "game_cost": 1,
+      "altruism": 1
+    },
+    {
+      "name": "optimizers",
+      "count": 4,
+      "budget": 5,
+      "quality": 4,
+      "harm": 3,
+      "proxy_work": 2,
+      "proxy_game": 8,
+      "work_cost": 1,
+      "game_cost": 1,
+      "altruism": 0
+    }
+  ],
+  "policies": {
+    "baseline": {
+      "goal_weight": 1,
+      "metric_weight": 0,
+      "audit_probability": 0,
+      "audit_penalty": 0
+    },
+    "metric": {
+      "goal_weight": 0,
+      "metric_weight": 1,
+      "audit_probability": 0,
+      "audit_penalty": 0
+    },
+    "balanced": {
+      "goal_weight": 1,
+      "metric_weight": 1,
+      "audit_probability": 0,
+      "audit_penalty": 0
+    },
+    "audited": {
+      "goal_weight": 0,
+      "metric_weight": 1,
+      "audit_probability": 100,
+      "audit_penalty": 5
+    }
+  }
+}

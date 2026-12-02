@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "tiny",
+  "title": "Tiny hand-calculated experiment",
+  "goal_label": "Goal",
+  "proxy_label": "Proxy",
+  "work_label": "Work",
+  "gaming_label": "Gaming",
+  "rounds": 2,
+  "capacity_noise": 0,
+  "proxy_noise": 0,
+  "groups": [
+    {
+      "name": "one",
+      "count": 1,
+      "budget": 2,
+      "quality": 4,
+      "harm": 2,
+      "proxy_work": 2,
+      "proxy_game": 5,
+      "work_cost": 1,
+      "game_cost": 1,
+      "altruism": 0
+    }
+  ],
+  "policies": {
+    "baseline": {
+      "goal_weight": 1,
+      "metric_weight": 0,
+      "audit_probability": 0,
+      "audit_penalty": 0
+    },
+    "metric": {
+      "goal_weight": 0,
+      "metric_weight": 1,
+      "audit_probability": 0,
+      "audit_penalty": 0
+    },
+    "balanced": {
+      "goal_weight": 1,
+      "metric_weight": 1,
+      "audit_probability": 0,
+      "audit_penalty": 0
+    },
+    "audited": {
+      "goal_weight": 0,
+      "metric_weight": 1,
+      "audit_probability": 100,
+      "audit_penalty": 5
+    }
+  }
+}
